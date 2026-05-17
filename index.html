@@ -341,12 +341,11 @@
         border: 1px solid #e6dfd6;
         color: #555;
         font-size: 10px;
-        letter-spacing: 2px;
+        letter-spacing: 1.5px;
         text-transform: uppercase;
         cursor: pointer;
         font-family: "Jost", sans-serif;
         font-weight: 400;
-        outline-offset: 3px;
       }
 
       .btn:hover {
@@ -418,6 +417,12 @@
           font-size: 56px;
         }
       }
+
+       @media (max-width: 382px) {
+        .ico-btn {
+            display: none;
+        }
+       }
     </style>
   </head>
 
@@ -507,7 +512,7 @@
           target="_blank"
           style="text-decoration: none; display: flex; align-items: center; justify-content: center;"
         >
-          <i class="bi bi-calendar-event"></i>&nbsp; Add to Calendar
+          <i class="bi bi-calendar-event ico-btn"></i>&nbsp; Add to Calendar
         </a>
 
         <a
@@ -516,7 +521,7 @@
           target="_blank"
           style="text-decoration: none; display: flex; align-items: center; justify-content: center;""
         >
-          <i class="bi bi-geo-alt-fill"></i>&nbsp; Get Directions
+          <i class="bi bi-geo-alt-fill  ico-btn"></i>&nbsp; Get Directions
         </a>
       </div>
     </div>
